@@ -1,0 +1,27 @@
+#navbar{
+    height: 40px;
+    width: 100vw;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+li{
+    list-style: none;
+}
+#outerdiv{
+    margin:5%;
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+}
+#innerdiv{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: rgb(36, 11, 11);
+}

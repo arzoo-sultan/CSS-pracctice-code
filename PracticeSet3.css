@@ -1,0 +1,44 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    
+}
+#div{
+       margin-top: 50px;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: green;
+    
+}
+#navbar{
+  padding: 10px;
+    height: 40px;
+    width: 90%vw;
+    background-color: black;
+    border: 1px solid black;
+    color: white;
+}
+a{
+    margin-right: 200px;
+}
+
+.box{
+    padding: 10px;
+    margin: 25px;
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    display: inline-block;
+}
+#box1{
+    background-color: red;
+    visibility: visibles;
+}
+#box2{
+    background-color: pink;
+}
+#box3{
+    background-color: green;
+    display: none;
+}

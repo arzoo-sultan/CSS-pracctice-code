@@ -1,0 +1,16 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+#imgdiv{
+    margin:1% ;
+    height: 100px;
+    width: 125px;
+    border: 1px solid black;
+    background-image: url(image2.png);
+    background-size:cover;
+    left: 90%; 
+    bottom: 2%;
+    position: fixed;
+    
+}

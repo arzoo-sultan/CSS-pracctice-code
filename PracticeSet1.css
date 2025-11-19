@@ -1,0 +1,22 @@
+* {
+ margin: 0%;
+ padding: 0%;
+}
+
+h4{
+    font-size: large;
+    color: blue;
+}
+#box{
+    height: 100px;
+    width: 100vw;
+    border: 1px solid black;
+    background-color: rgb(143, 143, 173);
+}
+.heading{
+    color: red;
+
+}
+#btn{
+    background-color: green;
+}

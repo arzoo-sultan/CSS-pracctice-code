@@ -1,0 +1,18 @@
+h1{
+    text-align: center;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+}
+#outer{
+    font-size: 25px;
+    height: 100px;
+    width: 100px;
+    background-color: rgb(173, 71, 71);
+}
+#inner{
+    font-size: 10px;
+    height: 50px;
+    width: 50px;
+    background-color: aliceblue;
+}

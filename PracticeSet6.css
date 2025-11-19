@@ -1,0 +1,10 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    text-align: center;
+}
+div{
+    position: relative;
+    top: 30px;
+    z-index: 1;
+}
